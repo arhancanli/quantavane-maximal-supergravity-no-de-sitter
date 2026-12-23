@@ -20,7 +20,7 @@ The potential is a quadratic form in the embedding tensor θ, and the scalar fie
 - The key argument: Dall'Agata and Inverso, [arXiv:1112.3345](https://arxiv.org/abs/1112.3345), eqs. (4.15) and (4.16), for D = 4.
 - D = 9 follows at once from the known list of gaugings ([arXiv:1106.1760](https://arxiv.org/abs/1106.1760), [arXiv:1203.6562](https://arxiv.org/abs/1203.6562)).
 - D = 8 is due to de Roo, Dibitetto and Yin ([arXiv:1110.2886](https://arxiv.org/abs/1110.2886)), with a computer algebra system. We add a short proof by hand.
-- D = 7: Samtleben and Weidner ([hep-th/0506237](https://arxiv.org/abs/hep-th/0506237)) solved the case where one of the two parts of the embedding tensor is zero. For the general case there was a numerical search by Partipilo ([arXiv:2205.06245](https://arxiv.org/abs/2205.06245)).
+- D = 7: Samtleben and Weidner ([hep-th/0506237](https://arxiv.org/abs/hep-th/0506237)) found all critical points for Z = 0 (one of the two parts of the embedding tensor) and treated examples with Z ≠ 0. For the general case there was a numerical search by Partipilo ([arXiv:2205.06245](https://arxiv.org/abs/2205.06245)).
 - D = 6: the general theory and its potential are due to Bergshoeff, Samtleben and Sezgin ([arXiv:0712.4277](https://arxiv.org/abs/0712.4277)).
 - For D = 7 in general and for D = 6 we have not found the statement in the literature. The search was by keywords, titles and lists of citations.
 
