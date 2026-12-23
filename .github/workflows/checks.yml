@@ -1,0 +1,31 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install numpy
+      - name: D = 8, constraints and generators
+        run: ./run_and_check.sh python3 dim8.py
+      - name: D = 7, constraints, generators and the two anti-de Sitter points
+        run: ./run_and_check.sh python3 dim7.py
+      - name: D = 6, constraints and generators
+        run: ./run_and_check.sh python3 dim6.py
+      - name: D = 6, constraints in components and the potential
+        run: ./run_and_check.sh python3 dim6_potential.py

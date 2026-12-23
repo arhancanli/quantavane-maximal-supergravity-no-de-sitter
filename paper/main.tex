@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\La}{\Lambda}\newcommand{\g}{\mathfrak g}\newcommand{\s}{\mathfrak s}\newcommand{\sm}{\mathfrak}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\rk}{\operatorname{rank}}\newcommand{\ad}{\operatorname{ad}}\newcommand{\im}{\operatorname{im}}
+\newcommand{\diag}{\operatorname{diag}}\newcommand{\vol}{\mathrm{vol}}\newcommand{\Jac}{\mathrm{Jac}}\newcommand{\T}{\theta}
+\emergencystretch=1.5em
+\title{Maximal supergravity has no de Sitter critical points\\in six or more dimensions}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 23 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider two-derivative supergravity with 32 supercharges in $D$ dimensions and all its gaugings that are described by an embedding tensor and have an action. Gaugings of the trombone symmetry have no action and are excluded; without this condition the statement is false. We prove that for $6\le D\le9$ the scalar potential $V$ has no critical point with $V>0$, stable or unstable. More precisely, $V=0$ at every critical point of every such gauging, except at the two known anti-de Sitter points of the $SO(5)$ theory in $D=7$. The only massive deformation of this type in $D=10$, that of Romans, has no critical point, and in $D=11$ there is no potential. In $D=3$, $4$ and $5$ de Sitter critical points are known, so the bound on $D$ cannot be improved. The proof is a classification up to duality. For almost all embedding tensors we write down a generator of the duality group that rescales the tensor. By an argument that Dall'Agata and Inverso gave for $D=4$, the potential then vanishes at all critical points. In the remaining cases we use the field equations and, for $D=6$, the signs of the parts of the potential. The result for $D=8$ is due to de Roo, Dibitetto and Yin, and $D=9$ follows at once from the known list of gaugings. For $D=7$, where only a part of the gaugings had been treated completely, and for $D=6$ we have not found the statement in the literature. The result is about the classical theories only. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{The question and the result}
+\subsection{The setting}
+In $D$ dimensions the ungauged maximal supergravity has a global duality group $G$, and its scalar fields take values in $G/K$, where $K$ is the maximal compact subgroup. A gauging is described by an \emph{embedding tensor} $\T$ \cite{dWST,Tri}. Supersymmetry requires that $\T$ lies in a certain representation of $G$ (linear constraint), and consistency requires a set of quadratic equations for $\T$ (quadratic constraint). For $6\le D\le9$ they are as follows.
+\begin{center}\small
+\begin{tabular}{l|l|l|l}
+$D$&$G$&embedding tensor&source\\\hline
+9&$\R^+\times SL(2)$&$\theta_i$ in $\mathbf2_{+3}$, $\kappa^{ij}=\kappa^{ji}$ in $\mathbf3_{-4}$&\cite{FOT,DFMR}\\
+8&$SL(2)\times SL(3)$&$\xi_{Im}$ in $(\mathbf2,\mathbf3)$, $f_I{}^{mn}=f_I{}^{nm}$ in $(\mathbf2,\mathbf6')$&\cite{dRDY}\\
+7&$SL(5)$&$Y_{MN}=Y_{NM}$ in $\mathbf{15}$, $Z^{MN,P}$ in $\mathbf{40}$&\cite{SW}\\
+6&$SO(5,5)$&$\T^{AM}$ in $\mathbf{144}$&\cite{BSS}
+\end{tabular}\end{center}
+The scalar potential is $V(\phi)=V_0(L(\phi)^{-1}\T)$, where $L(\phi)\in G$ represents the point $\phi$ of $G/K$ and $V_0$ is a $K$-invariant quadratic form. A \emph{critical point} is a point where the derivatives of $V$ with respect to \emph{all} scalar fields vanish. It is a vacuum of the theory with a maximally symmetric space-time: de Sitter for $V>0$, Minkowski for $V=0$, anti-de Sitter for $V<0$. The word gauging includes the deformations by masses of $p$-forms that are described by the same tensor $\T$ and may have a small gauge group or none.
+
+\begin{theorem}\label{main} Let $6\le D\le9$. Consider maximal supergravity in $D$ dimensions with an embedding tensor that satisfies the linear and the quadratic constraint, with an action and without a gauging of the trombone symmetry. Then the potential has no critical point with $V>0$. More precisely:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item for $D=9$, $8$ and $6$, $V=0$ at every critical point;
+\item for $D=7$, $V=0$ at every critical point, except in the theory with gauge group $SO(5)$ ($Z=0$, $Y$ definite). This theory has exactly two critical points up to symmetry, $Y\propto\diag(1,1,1,1,1)$ and $Y\propto\diag(1,1,1,1,2)$, both with $V<0$.
+\end{itemize}\end{theorem}
+
+\paragraph{$D=10$ and $D=11$.} In $D=10$ the deformation with an action is the massive type IIA theory of Romans. Its potential is the square of one mass parameter times an exponential of the dilaton, so for a non-zero mass it has no critical point. In $D=11$ there are no scalar fields, and a cosmological constant is not possible \cite{BDHS}. So the title is correct for all $D\ge6$ in the same sense, but the theorem is about $6\le D\le9$.
+
+\paragraph{The condition on the trombone symmetry is needed.} The trombone symmetry rescales the metric and the other fields and is a symmetry of the equations of motion only. Its gaugings have no action \cite{LDS}. Chamblin and Lambert \cite{CL} point out that the massive type IIA theory of Howe, Lambert and West \cite{HLW}, which has no action, has de Sitter space as its vacuum. The corresponding mass parameters in $D=9$ are also excluded here.
+
+\subsection{What was known}
+\emph{The key argument.} Dall'Agata and Inverso \cite[eqs.~(4.15), (4.16)]{DI} observed for $D=4$: if the embedding tensor is an eigenvector of a non-compact generator of the duality group with a non-zero eigenvalue, all vacua are Minkowski. Catino, Dall'Agata, Inverso and Zwirner \cite[text after eq.~(2.13)]{CDIZ} use the same fact for contracted gaugings. Our Lemma~\ref{key} is this argument, for every $D$ and for every generator, also one with a compact part. The extension is small but it is used below.
+
+\emph{$D=9$.} The gaugings are classified in \cite{FOT} and \cite[Section~3.1]{DFMR}. The theorem follows from this in one line.
+
+\emph{$D=8$.} De Roo, Dibitetto and Yin \cite[Section~4.1]{dRDY} determined all critical points with a computer algebra system. There is one orbit, with gauge group $CSO(2,0,1)$ and $V=0$. We only add a short proof by hand of $V=0$.
+
+\emph{$D=7$.} Samtleben and Weidner \cite{SW} constructed the general theory and found all critical points for $Z=0$, their eq.~(6.15). For general $Y$ and $Z$ Dibitetto writes that the constraints ``reach a level of complexity that makes an exhaustive and general analysis difficult'' \cite{Dib}. Partipilo \cite{Par} made a numerical search over all gaugings. It reports the two anti-de Sitter points and Minkowski points, and no de Sitter point. The author says that the analysis is not exhaustive.
+
+\emph{$D=6$.} The general theory and its potential are due to Bergshoeff, Samtleben and Sezgin \cite{BSS}.
+
+For $D=7$ with general $Y$ and $Z$, and for $D=6$, we have not found the statement of Theorem~\ref{main} in the literature. Our search was by keywords, titles and lists of citations, so we may have missed it.
+
+\emph{Lower dimensions.} De Sitter critical points exist in $D=5$ for the gauge groups $SO(3,3)$ and $SO^*(6)=SU(3,1)$ \cite{DIP}, in $D=4$, for example for $SO(4,4)$ and $SO(5,3)$ \cite{GH,DI}, and in $D=3$ for $SO(4,4)^2$ and $SO(5,3)^2$ \cite{FNS}. As far as we know, a classification for $D\le5$ is open.
+
+\subsection{What the result means, and what it does not mean}
+In plain words: if one asks for the full amount of 32 supercharges in the Lagrangian, and for at least six space-time dimensions, then no choice of the gauge group and of the masses gives an equilibrium with positive vacuum energy, not even an unstable one.
+
+The limits are these. (1) The theories are classical, with two derivatives. Quantum corrections and higher derivatives are not considered. (2) Nothing follows for string theory in general, or for theories with fewer supersymmetries. In $D=7$ with 16 supercharges there are gaugings with stable de Sitter points \cite{DFM}, so a proof must use the constraints of the maximal theory. (3) The theorem is about critical points. Solutions in which the scalar fields run are not excluded. (4) It is a different statement from the no-go theorems for classical compactifications of string theory. For example, \cite{AH} excludes de Sitter solutions of this kind in $D\ge7$. Many gaugings are not known to come from ten or eleven dimensions, and on the other hand compactifications usually have less supersymmetry. (5) For $D=5$ and $D=4$ we prove nothing.
+
+\section{Three lemmas}
+\subsection{A generator that rescales the embedding tensor}
+We write $X.\T$ for the action of $X\in\g=\mathrm{Lie}(G)$ on $\T$, and $\g.\T=\{X.\T\}$.
+\begin{lemma}[Dall'Agata and Inverso \cite{DI} for $D=4$]\label{key} Let $\T'$ be any element of the orbit $G\T$. If $X.\T'=\T'$ for some $X\in\g$, then $V=0$ at every critical point of the theory with embedding tensor $\T$.\end{lemma}
+\begin{proof} If $X.\T'=\T'$ and $\T''=h\T'$ with $h\in G$, then $hXh^{-1}.\T''=\T''$. So the hypothesis holds for all elements of the orbit, in particular for $\T_\phi=L(\phi)^{-1}\T$ at a critical point $\phi$, with some generator $X_\phi$. The derivative of $V_0(e^{tX}\T_\phi)$ at $t=0$ is linear in $X\in\g$. It vanishes for $X\in\mathrm{Lie}(K)$, since $V_0$ is $K$-invariant, and for $X$ in the non-compact part, since $\phi$ is a critical point. So it vanishes for $X=X_\phi$. But for this $X$ the derivative is $2V_0(\T_\phi)=2V(\phi)$.\end{proof}
+So we may use all of $G$, and not only $K$, to bring $\T$ to a normal form, and then we have to find $X$. If $X$ is diagonal, the condition is that all components of $\T$ have \emph{weight} $1$. If $X.\T=c\T$ with $c\ne0$, we rescale $X$.
+
+\subsection{Lie algebras of dimension four}
+Let $N$ be a real vector space with basis $e_a$ and $f\in\La^2N^*\otimes N$, that is $[e_a,e_b]=f_{ab}{}^ce_c$, where the Jacobi identity is not assumed. We say that $f$ has no trace if $f_{ab}{}^b=0$. For a Lie algebra this means that it is unimodular. Let $f^c=\frac12f_{ab}{}^c\,e^a\wedge e^b$ and let $\iota_b$ be the contraction with $e_b$. The Jacobi identity is $\Jac^a:=\sum_bf^b\wedge\iota_bf^a=0$ for all $a$.
+\begin{lemma}\label{jac} Let $f$ have no trace. (a) If $\dim N=4$ and $f^a\wedge f^b=J^{ab}\,\vol$, then the Jacobi identity holds if and only if $J=0$. (b) If $\dim N=5$, it holds if and only if $f^a\wedge f^n\wedge e^p=f^a\wedge f^p\wedge e^n$ for all $a,n,p$.\end{lemma}
+\begin{proof} Since $\sum_b\iota_bf^b=0$, we have $\sum_b\iota_b(f^a\wedge f^b)=\sum_b\iota_bf^a\wedge f^b=\Jac^a$. In dimension four the left side is $\sum_bJ^{ab}\iota_b\vol$. This proves (a). In dimension five there is no 6-form, so
+$0=\sum_b\iota_b(f^a\wedge f^b\wedge e^n\wedge e^p)=\Jac^a\wedge e^n\wedge e^p+f^a\wedge f^n\wedge e^p-f^a\wedge f^p\wedge e^n$, and a 3-form $\omega$ vanishes if $\omega\wedge e^n\wedge e^p=0$ for all $n,p$.\end{proof}
+\begin{lemma}\label{der} Every real unimodular Lie algebra $L$ of dimension four has a derivation with non-zero trace.\end{lemma}
+\begin{proof} If $L$ is not solvable, its Levi factor $\s$ has dimension three and the radical has dimension one, so $L=\s\oplus\R$. The projection on $\R$ is a derivation of trace $1$. Now let $L$ be solvable with nilradical $M$. We use that $[L,L]\subset M$ and that the centralizer of $M$ lies in $M$. So $L/M$ is abelian, all elements of $L$ act on $M$ with trace zero since $L$ is unimodular, and if $M$ is abelian, $L/M$ acts faithfully on $M$. If $\dim M=1$, a space of dimension three would act faithfully on $\R$. If $\dim M=2$, then $M=\R^2$, and a space of dimension two of commuting traceless $2\times2$ matrices would be needed, but such spaces have dimension at most one. If $\dim M=4$, $L$ is $\R^4$, $\mathrm{nil}_3\oplus\R$ or $\mathrm{nil}_4$, and each of these has a grading with positive weights. If $M=\R^3$, take the identity on $M$ and $0$ on a complement $e_4$. Finally let $M=\mathrm{nil}_3$ with $[x,y]=z$. If $e_4$ acts on $M/\langle z\rangle$ by $A$, it acts on $z$ by $\tr A$, so $\tr A=0$. By adding to $e_4$ an element of $M$ we reach that $e_4$ maps $\langle x,y\rangle$ to itself. Then $\diag(1,1,2,0)$ on $x,y,z,e_4$ is a derivation.\end{proof}
+If $D_0$ is such a derivation, its trace can be rescaled to any value.
+
+\subsection{An elementary fact}
+\begin{lemma}\label{prop} Let $A$, $B$ be real symmetric matrices of the same size such that $Au$ and $Bu$ are linearly dependent for every vector $u$. Then $A$ and $B$ are proportional (one of them may be zero).\end{lemma}
+\begin{proof} Let $A$ have rank at least two. If $Au$ and $Av$ are linearly independent, then $Bu=cAu$ and $Bv=cAv$ with the same $c$, as one sees from $u+v$. Such vectors $u$ generate the whole space, so $B=cA$. The same holds with $A$ and $B$ exchanged. If both have rank at most one, $A=\alpha aa^T$ and $B=\beta bb^T$, then $\alpha\beta(a\cdot u)(b\cdot u)\,a\wedge b=0$ for all $u$, so $\alpha\beta=0$ or $a$ and $b$ are parallel.\end{proof}
+
+\section{Nine and eight dimensions}
+\paragraph{$D=9$.} The quadratic constraints \cite[eqs.~(3.3), (3.4)]{DFMR} are the two irreducible parts of $\theta_i\kappa^{jk}=0$. So $\theta=0$ or $\kappa=0$. What remains has one non-zero weight under $\R^+$, and Lemma~\ref{key} applies with a multiple of the generator of $\R^+$.
+
+\paragraph{$D=8$.} The quadratic constraints \cite[eq.~(2.8)]{dRDY} are
+\begin{equation*}\text{(a)}\ \epsilon^{IJ}\xi_{Ip}\xi_{Jq}=0,\qquad\text{(b)}\ f_{(I}{}^{np}\xi_{J)p}=0,\qquad\text{(c)}\ \epsilon^{IJ}\bigl(\epsilon_{mqr}f_I{}^{qn}f_J{}^{rp}+f_I{}^{np}\xi_{Jm}\bigr)=0 .\end{equation*}
+\emph{Case $\xi=0$.} Contract (c) with $u_nu_p$: the vectors $f_1u$ and $f_2u$ are parallel for all $u$. By Lemma~\ref{prop} $f_I=v_If$. Take for $X$ the element of $\sm{sl}(2)$ with $X.v=v$.
+
+\emph{Case $\xi\ne0$.} By (a) $\xi_{Ip}=v_I\xi_p$, and we choose the basis such that $\xi_{1p}=\xi_p$, $\xi_{2p}=0$. By (b) $f_1\xi=f_2\xi=0$. So $f_1,f_2\in S^2P$, where $P\subset\R^3$ is the plane on which $\xi$ vanishes. Let $\epsilon$ be the area form of $P$. The matrices $F_I=f_I\epsilon$ on $P$ are traceless, and (c) says $[F_1,F_2]=cF_2$ with a constant $c\ne0$. If $f_2=0$, only the index $I=1$ occurs, and we take the generator of $\sm{sl}(2)$ with weight $1$ on it. If $f_2\ne0$, then $F_2$ is nilpotent, so $f_2=\pm nn^T$ with $n\in P$, and the relation gives $f_1=c_1(nn'^T+n'n^T)+c_2\,nn^T$ with $n'\in P$ and $c_1\neq0$. The element of $SL(2)$ that adds a multiple of the second component to the first removes $c_2$ and does not change $\xi_{Ip}$. Now give the index $I=1,2$ the weights $1,-1$ and give $n,n'$ and a third axis the weights $1,-1,0$. Then $f_2$, $f_1$ and $\xi$ have the weights $-1+2$, $1+1-1$ and $1-0$. All are equal to $1$.
+
+\section{Seven dimensions}\label{seven}
+Let $U=\R^5$ with basis $e_M$. Then $Y$ is a quadratic form on $U$ and $Z\in\La^2U\otimes U$ with $Z^{[MN,P]}=0$. The quadratic constraint \cite[eq.~(2.10)]{SW} is
+\begin{equation}\label{q7}Y_{MQ}Z^{QN,P}+2\,\epsilon_{MRSTU}Z^{RS,N}Z^{TU,P}=0 .\end{equation}
+The second term is symmetric in $N,P$. With $Z^{[MN,P]}=0$ the antisymmetric part gives $Z^{NP,Q}Y_{QM}=0$. So the last index of $Z$ lies in $N:=\ker Y$. Let $t=\rk Y$. We use indices $x,y$ for a complement of $N$, with $Y_{xy}$ non-degenerate and diagonal, and $a,b,c$ for $N$. The cyclic identity gives $Z^{xy,\cdot}=0$ and that $S_x{}^{ab}:=Z^{xa,b}$ is symmetric. The third part of $Z$ is $q^{ab,c}:=Z^{ab,c}$. Numerical factors that do not matter are written as $c_1,c_2,\ldots\ne0$. A diagonal $X$ with weights $w_M$ on $e_M$ gives $Y_{MN}$ the weight $-w_M-w_N$, and it must have trace zero.
+
+\paragraph{$t=5$.} Then $Z=0$, and at the origin $V=\frac1{64}(2\tr Y^2-(\tr Y)^2)$ \cite[eq.~(5.24)]{SW}. The field equation is $2Y^2-Y\tr Y=c\,\mathbf 1$. This case was solved in \cite[eq.~(6.15)]{SW}. If all eigenvalues are equal, $Y\propto\diag(1,1,1,1,1)$. Otherwise there are two eigenvalues $a\neq b$ with multiplicities $p\ge q\ge1$, $p+q=5$, and $a+b=\frac12\tr Y$, that is $(p-2)a=(2-q)b$. For $(p,q)=(3,2)$ this gives $a=0$, which is not possible for $\rk Y=5$. For $(4,1)$ it gives $b=2a$. The values of $V$ for $Y=\diag(1,1,1,1,1)$ and $\diag(1,1,1,1,2)$ are $-\frac{15}{64}$ and $-\frac{20}{64}$.
+
+In all other cases we find $X$ with $X.\T=\T$.
+
+\paragraph{$t=4$.} $N$ has dimension one, $S_x{}^{55}=w_x$, and the second term of \eqref{q7} vanishes, so $Yw=0$ and $w=0$. So $Z=0$ and $X=\diag(-\frac12,-\frac12,-\frac12,-\frac12,2)$.
+
+\paragraph{$t=3$.} Now $q^{ab,c}=\epsilon^{ab}v^c$. Let $s_x=S_x\epsilon\in\sm{sl}(2,\R)$. Equation \eqref{q7} says $Y_{xy}s_y=c_1\epsilon_{xyz}[s_y,s_z]$. Since $Y$ is non-degenerate, this means that $e_x\mapsto s_x$ is a homomorphism from the simple Lie algebra $\sm{so}(Y)$ to $\sm{sl}(2,\R)$. So $S=0$, or the $s_x$ are a basis of $\sm{sl}(2,\R)$.
+\par If $S\ne0$, the maps $e_x\mapsto e_x+n_x{}^ae_a$ fix $Y$ and $S$ and add $c_2\,\epsilon_{ca}n_x{}^cS_x{}^{ab}$ to $v^b$. Every vector is of this form, so we can reach $q=0$. Then $X=\diag(-\frac12,-\frac12,-\frac12,\frac34,\frac34)$ gives $Y$ and $S$ the weight $1$.
+\par If $S=0$, we choose the first axis of $N$ along $v$ and take $X=\diag(-\frac12,-\frac12,-\frac12,-\frac12,2)$. The weight of $q$ is $(-\frac12+2)-\frac12=1$.
+
+\paragraph{$t=2$.} We write $q^{ab,c}=\epsilon^{abd}m_d{}^c$ with $\tr m=0$. Equation \eqref{q7} with $M=c$ says that $S_1u$ and $S_2u$ are parallel for all $u$, so $S_1$ and $S_2$ are proportional by Lemma~\ref{prop}. With $M=x$ and $\mathcal L(S)=Sm+(Sm)^T$ it says
+\[y_1S_1=-8\,\mathcal L(S_2),\qquad y_2S_2=8\,\mathcal L(S_1),\qquad Y=\diag(y_1,y_2).\]
+If $S\ne0$, then $S_2\neq0$ and $S_1=kS_2$, and the two equations give $y_2=-k^2y_1$. So $S=(ke_1+e_2)\otimes S_2$, where $ke_1+e_2$ is a null vector of $Y$. It is an eigenvector of the generators of $\sm{so}(Y)=\sm{so}(1,1)$. Let $B$ be the one with eigenvalue $\frac56$. Take $X=-\frac12+B$ on the complement and $\frac13$ on $N$. The weights are $1$ for $Y$, $3\cdot\frac13$ for $q$ and $-\frac12+\frac56+\frac23$ for $S$. If $S=0$, the same $X$ without $B$ works.
+
+\paragraph{$t=1$.} $N$ has dimension four. We write $Z^{ab,c}=\frac12\epsilon^{abde}f_{de}{}^c$. The cyclic identity says that $f$ has no trace. With $Y=\diag(y,0,0,0,0)$, $S=S_1$ and $J$ as in Lemma~\ref{jac}, \eqref{q7} becomes
+\begin{equation}\label{t1}y\,S^{ab}=c_3J^{ab},\qquad f_{cd}{}^aS^{db}+f_{cd}{}^bS^{da}=0 .\end{equation}
+The second equation says that $S$ is invariant under all maps $\ad_u=[u,\cdot\,]$ of $N$. We claim that $S=0$. Suppose not. We show that the Jacobi identity holds. Then $J=0$, and \eqref{t1} gives $S=0$, a contradiction. Let $I\ne0$ be the image of $S$. All $\ad_u$ map $I$ to itself, and on $I$ they lie in the Lie algebra $\sm{so}(S)$ of the non-degenerate form $S^{-1}$.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $\dim I=4$. Lowered with $S^{-1}$, $f$ is totally antisymmetric, so it is the contraction of the volume form with a vector $n$. If $n$ is not null, $f$ is $\sm{so}(3)\oplus\R$ or $\sm{so}(2,1)\oplus\R$. The Jacobi identity is polynomial in $n$, so it holds for all $n$.
+\item $\dim I=3$, $N=I+\R e_4$. On $I$ the bracket is a multiple $k$ of the cross product. If $k\ne0$, every element of $\sm{so}(S)$ is $\ad_i|_I$ for some $i\in I$, so after a change of $e_4$ we have $[e_4,I]=0$ and $N=I\oplus\R$. If $k=0$, $I$ is abelian and $N$ is a semidirect product $\R e_4\ltimes I$.
+\item $\dim I=2$. If $i\in I$ is not null, $\ad_i|_I\in\sm{so}(S)$ annihilates $i$, so it is zero. Such $i$ span $I$, so $I$ is abelian and $\ad_I|_I=0$. Since $\dim\sm{so}(S)=1$, there is $e_4\notin I$ with $[e_4,I]=0$. Let $e_3$ complete the basis. The coefficients of $e_3$ and $e_4$ in $[e_3,e_4]$ vanish because $f$ has no trace. So $[e_3,e_4]\in I$, and the Jacobi identity holds.
+\item $\dim I=1$. Then $[u,I]=0$ for all $u$. The quotient $N/I$ has dimension three and no trace. So the Jacobi identity holds in it (the first step of the proof of Lemma~\ref{jac}, since there is no 4-form), and $f$ is an extension of it by a 2-form $\omega$. The Jacobi identity is $d\omega=0$. It holds because on a unimodular Lie algebra of dimension $n$ all $(n-1)$-forms are closed.
+\end{itemize}
+So $S=0$ and $f$ is a unimodular Lie algebra. By Lemma~\ref{der} it has a derivation $D_0$ with $\tr D_0=\frac52$. Take $X=-\frac12$ on $e_1$ and $X=D_0-\frac12$ on $N$. The trace is $-\frac12+\frac52-2=0$. The weight of $Y$ is $1$, and that of $q$ is $\tr D_0+3\cdot(-\frac12)=1$.
+
+\paragraph{$t=0$.} Now $Y=0$, and \eqref{q7} says that the five bivectors $Z^{\cdot\cdot,P}$ have wedge products zero with themselves and with each other. So each of them is zero or represents a plane, and any two of these planes meet. By a well-known fact there are two possibilities.
+\par\emph{(A) All are multiples of a common vector $v$}: $Z^{\cdot\cdot,P}=v\wedge w^P$. Let $v=e_5$. By the cyclic identity $w^{ij}:=Z^{5i,j}$ is symmetric in $i,j\le4$, and $u^i:=Z^{5i,5}$ is free. We also write
+\begin{equation}\label{A}Z=v\wedge w+(v\wedge u)\otimes v .\end{equation}
+The map $e_i\mapsto e_i+n_ie_5$ adds $w^{ij}n_j$ to $u^i$. So we can remove the part of $u$ in the image of $w$. If $\rk w=4$, then $u=0$ and $X=\diag(-\frac12,-\frac12,-\frac12,-\frac12,2)$. If $\rk w\le3$, choose a complement of the image of $w$ in the span of $e_1,\dots,e_4$ that contains $u$. Let $X$ be $1$ on $e_5$, $0$ on the image of $w$, $-1$ on $u$ (on any vector of the complement if $u=0$) and $0$ on the remaining axes. Its trace is $0$, and $w$ and $u$ have the weights $1+0$ and $2-1$.
+\par\emph{(B) All lie in $\La^2U_3$ for a subspace $U_3$ of dimension three.} The cyclic identity implies that then also the last index lies in $U_3$. Take $X=\frac13$ on $U_3$ and $-\frac12$ on a complement.
+
+This proves Theorem~\ref{main} for $D=7$.
+
+\section{Six dimensions}\label{six}
+\subsection{The embedding tensor on an isotropic plane}
+The embedding tensor consists of ten spinors $\T^M$ of one chirality of $SO(5,5)$ with $\gamma_M\T^M=0$. The quadratic constraints \cite[eq.~(3.7)]{BSS} are
+\begin{equation}\label{q6}\T^{AM}\T^{BN}\eta_{MN}=0,\qquad \T^{AM}\,\T^{B[N}(\gamma^{P]})_{AB}=0 .\end{equation}
+By the first one the vectors $\T^{A\,\cdot}\in\R^{5,5}$ span an isotropic subspace. It is contained in an isotropic subspace $U$ of dimension five. We move the critical point to the origin. The subgroup $K=SO(5)\times SO(5)$ belongs to a decomposition of $\R^{5,5}$ into a positive and a negative $\R^5$. The subspace $U$ is the graph of an isometry (up to the sign of the metric) between them. So there are orthonormal bases $p_i$ of the positive and $n_i$ of the negative $\R^5$ such that $U$ is spanned by $e_i=\frac1{\sqrt2}(p_i+n_i)$, $i\le5$. The spinors with the chirality of $\T$ are then either the even or the odd forms on $U$, depending on $U$. This gives an even and an odd family. On forms the gamma matrices of $e_i$ and of the dual vectors $e^i$ are $e_i\wedge$ and the contraction $\iota^i$. We have $\sm{so}(5,5)=\sm{gl}(5)\oplus\La^2U\oplus\La^2U^*$. The subalgebra $\sm{gl}(5)\oplus\La^2U$ preserves $U$, and together with $\mathrm{Lie}(K)$ it spans $\sm{so}(5,5)$. So it gives all field equations. An element $b\in\La^2U$ acts by $b\,\wedge$, and $X\in\sm{gl}(5)$ acts on the tensors below in the usual way, with an additional term $\mp\frac12\tr X$.
+
+Let $\varepsilon^i$ and $\varepsilon^{ij}$ be the 4-forms and 3-forms with $e_j\wedge\varepsilon^i=\delta_j^i\,\vol$ and $e_k\wedge e_l\wedge\varepsilon^{ij}=(\delta_k^i\delta_l^j-\delta_k^j\delta_l^i)\,\vol$. The linear constraint is $\sum_ke_k\wedge\T^k=0$, with the solutions
+\begin{align*}
+\text{even:}\quad&\T^k=\tfrac12Z^{ab,k}e_a\wedge e_b+m_i{}^k\varepsilon^i,&&Z^{[ab,k]}=0,\ \tr m=0;\\
+\text{odd:}\quad&\T^k=Y^{kn}e_n+\tfrac12f_{ab}{}^k\varepsilon^{ab}+g^k\,\vol,&&Y^{kn}=Y^{nk},\ f_{ab}{}^b=0 .
+\end{align*}
+\begin{center}\small
+\begin{tabular}{l|cc|ccc}&$Z$&$m$&$Y$&$f$&$g$\\\hline
+dimension&40&24&15&45&5\\
+weight under $\mathbf1\in\sm{gl}(5)$&$\frac12$&$\frac52$&$-\frac12$&$\frac32$&$\frac72$\\
+additional term&$-\frac12\tr X$&$+\frac12\tr X$&$-\frac12\tr X$&$+\frac12\tr X$&$+\frac12\tr X$\\
+\end{tabular}\end{center}
+Here $m$ is the linear map $m(e_i)=m_i{}^ke_k$ of $U$. The elements $b\in\La^2U$ act by
+\begin{equation}\label{b}m_i{}^k\to m_i{}^k+B_{iab}Z^{ab,k};\qquad f_{ij}{}^k\to f_{ij}{}^k+B_{ijl}Y^{lk},\quad g^k\to g^k+\tfrac12b^{ij}f_{ij}{}^k+O(b^2),\end{equation}
+where $B$ is a 3-form dual to $b$, so any 3-form.
+
+\paragraph{The quadratic constraints.} The invariant pairing of two spinors is the part of degree five of $\tilde\alpha\wedge\beta$, where the tilde reverses the order of the factors. The first constraint in \eqref{q6} holds on $U$. The second one says that $\langle\T^M,e_P\wedge\T^N\rangle=0$ and that $\langle\T^M,\iota^P\T^N\rangle$ is symmetric in $N,P$. A short calculation gives, for the \emph{even family},
+\begin{equation}\label{ce}\epsilon_{abPcd}Z^{ab,M}Z^{cd,N}=0,\qquad Z^{iN,M}m_i{}^P+Z^{Pi,M}m_i{}^N+Z^{PN,i}m_i{}^M=0 .\end{equation}
+The second equation says that $m$, acting on $U$, annihilates the tensor $Z$: $m.Z=0$. For the \emph{odd family}
+\begin{gather}
+Y^{Mi}f_{iP}{}^N+Y^{Ni}f_{iP}{}^M=0,\label{c1}\\
+f^M\wedge f^N\wedge e^P-f^M\wedge f^P\wedge e^N=\bigl(Y^{MP}g^N-Y^{MN}g^P\bigr)\vol^* .\label{c2}
+\end{gather}
+Here $f^M=\frac12f_{ab}{}^Me^a\wedge e^b$ and $\vol^*=e^1\wedge\dots\wedge e^5$.
+
+\paragraph{The potential.} The potential \cite[eq.~(3.43)]{BSS} is, up to a positive factor, $\sum_{a,b\le5}\langle T^a,\gamma_b\gamma_aT^b\rangle=2|T|^2-|\sum_a\gamma_aT^a|^2$, where $T^a$ are the components along the first $\R^5$. For $\T$ on $U$ this is proportional to
+\[V=|\T|^2-\tfrac12\Bigl|\sum_k\iota^k\T^k\Bigr|^2 .\]
+Forms of different degree are orthogonal, so there are no cross terms. In our units
+\begin{align}\label{pot}
+V_Z&=\tfrac12\Bigl(\sum(Z^{ab,k})^2-\sum_a\bigl(\sum_bZ^{ab,b}\bigr)^2\Bigr),&V_m&=\tfrac14|m+m^T|^2,\\
+V_Y&=\tr Y^2-\tfrac12(\tr Y)^2,\qquad V_f=\tfrac14|f|^2+\tfrac12f_{ab}{}^cf_{ac}{}^b,&V_g&=\tfrac12|g|^2.\notag
+\end{align}
+The derivative of a part of $V$ with weight $w$ along $X$ is $2w$ times this part. For $X=\mathbf1$ the field equation is
+\begin{equation}\label{gl1}\text{even: }V_Z+5V_m=0,\qquad\text{odd: }-V_Y+3V_f+7V_g=0 .\end{equation}
+
+\subsection{The even family}\label{evenf}
+If $Z=0$, there is only one weight, and $V=0$ by Lemma~\ref{key}. Let $Z\ne0$. By \eqref{ce} the bivectors $Z^{\cdot\cdot,P}$ have wedge products zero, so we have the cases (A) and (B) of $t=0$ in Section~\ref{seven}.
+
+\paragraph{Case (B).} We rotate $U_3$ to the span of the first three axes with $SO(5)\subset K$. Then $Z^{ab,c}=\epsilon^{abd}M_d{}^c$ with $\tr M=0$. Equation \eqref{pot} gives $V_Z=|M|^2-\frac14|M-M^T|^2=\frac14|M+M^T|^2\ge0$. Also $V_m\ge0$. So \eqref{gl1} gives $V_Z=V_m=0$ and $V=0$.
+
+\paragraph{Case (A), normal form.} We show that $\T\in\g.\T$. Let $Z$ be as in \eqref{A}, $U=\R v\oplus U_4$, $W=\im w\subset U_4$ and $r=\rk w$. As before we can assume that $u=0$ or $u\notin W$, and we choose a complement $C$ of $W$ in $U_4$ that contains $u$. If $r=1$ and $u=0$, then $Z=\pm(v\wedge e)\otimes e$, and we rename: with $e$ as the new $v$ this is the case $w=0$, $u\ne0$. So now $r\ge2$ or $u\ne0$.
+
+The vector $v$ is an eigenvector of $m$, $m(v)=\lambda v$. Indeed, for $r=0$ the line $\R v$ is the span of the last index of $Z$. For $r\ge1$ the bivectors $v\wedge w^P$ span a space of dimension at least two, and $\R v$ is the set of vectors whose wedge product with all of them is zero. Both are preserved by $m$, since $m.Z=0$.
+
+Write $m(e_i)=n(e_i)+q_iv$ on $U_4$. Then $m.Z=0$ says
+\begin{equation}\label{mz}nw+wn^T+\lambda w=0,\qquad n(u)+2\lambda u+wq=0 .\end{equation}
+So $n(W)\subset W$, and $n|_W+\frac\lambda2\in\sm{so}(w)$. By \eqref{b} we may add to $m$ the map
+\[n_i{}^k\to n_i{}^k+\beta_{ij}w^{jk},\qquad q_i\to q_i+\beta_{ij}u^j\]
+with any antisymmetric $4\times4$ matrix $\beta$, and \eqref{mz} remains true. With $\beta$ on $W\times W$ we remove the part of $n|_W$ in $\sm{so}(w)$. With $\beta$ on $C\times W$ we remove the part of $n$ that maps $C$ to $W$. Then the component of \eqref{mz} along $W$ is $wq=0$, so $q$ vanishes on $W$, and the component along $C$ is $n(u)=-2\lambda u$. If $u\neq0$, we can with $\beta$ on $C\times C$ add to $q|_C$ any linear form that vanishes on $u$. Now
+\[m=-\tfrac\lambda2\ \text{on }W,\qquad m(C)\subset C\oplus\R v,\qquad m(v)=\lambda v,\qquad \tr m=0 .\]
+
+\paragraph{Case (A), the generator.} Let $X$ have the value $a$ on $W$ and $\zeta$ on $v$, let $X(u)=\gamma u$, and let $\sigma=\tr X$. The three weights that must be $1$ are
+\begin{equation}\label{w}\zeta+2a-\tfrac\sigma2\ \ (w),\qquad2\zeta+\gamma-\tfrac\sigma2\ \ (u),\qquad\mu+\tfrac\sigma2\ \ (m),\quad\text{where }[X,m]=\mu m .\end{equation}
+\emph{1. $u=0$, $r\ge2$.} Take $X=a$ on $W$ and $X=\zeta$ on $C\oplus\R v$ with $a=\frac{2r-8}{3r-10}$ and $\zeta=2-2a$. Then $\sigma=ra+(5-r)\zeta=2$ and $\mu=0$.
+
+\emph{2. $u\ne0$, and $q(u)=0$ or $\lambda\ne0$.} If $\lambda\ne0$, we replace $u$ by $u+\alpha v$ as a basis vector. This does not change $Z$. Since $-2\lambda\ne\lambda$, we reach $q(u)=0$ for a suitable $\alpha$, and then $q=0$ with $\beta$ on $C\times C$. Let $X=a$ on $W$, $\zeta$ on $v$ and $\gamma$ on $C$ with
+\[\zeta=\frac{12-2r}{14-3r},\qquad\gamma=2-2\zeta,\qquad a=1-\tfrac\zeta2,\qquad r\le3 .\]
+Then $\sigma=ra+\zeta+(4-r)\gamma=2$ and $\mu=0$.
+
+\emph{3. $u\ne0$, $\lambda=0$, $q(u)\ne0$.} Now $m=0$ on $W$ and on $v$, $n(u)=0$ and $\tr n|_C=0$. Suppose first that $C=C_0\oplus C_1$ with $n(C_0)\subset C_0$, $n(C_1)\subset C_1$, $u\in C_0$ and $d_1=\dim C_1\geq1$. We choose $q=0$ on $C_1$ and take $X=\frac23$ on $W$, $v$ and $C_0$, and $X=\frac23-\frac4{3d_1}$ on $C_1$. Then $\sigma=2$, $\mu=0$ and $a=\zeta=\gamma=\frac23$.
+
+If there is no such decomposition, then $n$ is nilpotent on $C$ (otherwise take the generalized eigenspace of the eigenvalue $0$ for $C_0$ and its invariant complement for $C_1$), and $C$ is one Jordan chain $x_1\to x_2\to\dots\to x_d=u$ with $d=4-r$. To see the second point write $u$ as a combination of the last vectors of the chains in a Jordan basis. The shortest chain that occurs can be replaced by a chain that ends in $u$, and the other chains span $C_1$. We choose $q(x_j)=0$ for $j<d$ and take, with $\mu=\frac8{3d^2}$,
+\[X=\tfrac23\ \text{on }v,\qquad X=\tfrac23-\tfrac\mu2\ \text{on }W,\qquad X=\tfrac23-(1+d-j)\mu\ \text{on }x_j .\]
+Then $[X,m]=\mu m$ and
+$\sigma=\frac{10}3-\mu\bigl(\frac{4-d}2+\frac{d(d+1)}2\bigr)=\frac{10}3-2\mu-\frac{\mu d^2}2=2-2\mu$. The weights \eqref{w} are $\frac23+\frac43-\mu-(1-\mu)=1$, the same for $u$, and $\mu+1-\mu=1$.
+
+So in case (A) $V=0$ by Lemma~\ref{key}.
+
+\subsection{The odd family}
+\paragraph{$Y\ne0$.} Let $r=\rk Y$, let $I=\im Y\subset U$, and let $W$ be a complement of $I$. By \eqref{c1} all maps $\ad_p=[e_p,\cdot\,]$ defined by $f$ preserve $I$ and are antisymmetric with respect to $Y^{-1}$ on $I$. So the part of $f$ with at least one lower index in $I$ takes values in $I$. Lowered with $Y^{-1}$ it is a 3-form with at least two legs in $I$. By \eqref{b} we can remove it, and also the part of $f$ that maps $W\times W$ to $I$. What remains is $f':W\times W\to W$, and it has no trace. In \eqref{c2} take $M$ in $I$. Then $f^M=0$ and $Y^{MP}g^N=Y^{MN}g^P$.
+\par\emph{$r\ge2$.} Then $g=0$. Take $X=a$ on $I$ and $X=d$ on $W$ with $a=\frac{2(4-r)}{6-r}$ and $d=\frac{4-2r}{6-r}$. Then $\sigma=\tr X=ra+(5-r)d$, and the weights are $2a-\frac\sigma2=1$ for $Y$ and $-d+\frac\sigma2=1$ for $f'$.
+\par\emph{$r=1$.} Then $g\in I$. For $M$ in $W$ the right side of \eqref{c2} is zero, so $f'$ is a unimodular Lie algebra by Lemma~\ref{jac}(b). By Lemma~\ref{der} it has a derivation $D_0$ with $\tr D_0=\frac83$. Take $X=\frac23$ on $I$ and $X=D_0-\frac23$ on $W$. Then $\sigma=\frac23+\frac83-\frac83=\frac23$, and the weights are $\frac43-\frac13=1$ for $Y$, $\frac23+\frac13=1$ for $g$ and $\frac23+\frac13=1$ for $f'$.
+\par In both cases $V=0$ by Lemma~\ref{key}.
+
+\paragraph{$Y=0$.} By \eqref{c2} and Lemma~\ref{jac}(b) $f$ defines a unimodular Lie algebra $L$ on $U$. If $g=0$, there is only one weight and $V=0$. We show that there is no critical point with $g\ne0$. Suppose there is one, at the origin. By \eqref{gl1} $3V_f+7V_g=0$, so
+\begin{equation}\label{neg}V=V_f+V_g=-\tfrac43V_g=-\tfrac23|g|^2<0 .\end{equation}
+The equations of $b\in\La^2U$ are $\sum_kf_{ij}{}^kg^k=0$ by \eqref{b}. So $g$ is orthogonal to $[L,L]$, and $M:=g^\perp$ is an ideal of $L$. Choose an orthonormal basis with $e_5$ along $g$ and let $A$ be the matrix of $\ad_{e_5}$ on $M$. $M$ is unimodular and $\tr A=0$. Inserting this in \eqref{pot} gives
+\begin{equation}\label{split}V_f=V_M+V_A,\qquad V_A=\tfrac14|A+A^T|^2 ,\end{equation}
+where $V_M$ is the same expression for the Lie algebra $M$. Now take the generator $X$ with the value $1$ on $e_5$ and $0$ on $M$. The weights of $f|_M$, $A$ and $g$ are $\frac12$, $-\frac12$ and $\frac32$. So
+\[V_M-V_A+3V_g=0\quad\text{and}\quad3V_M+3V_A+7V_g=0,\qquad\text{hence}\quad V_M=-\tfrac83V_g<0 .\]
+\par\emph{$M$ is solvable.} Then $V_M\ge0$, a contradiction. In fact $V\ge0$ holds for every solvable unimodular Lie algebra with any inner product, by induction on the dimension: there is an ideal of codimension one, it is unimodular and solvable, and \eqref{split} holds for it. (Up to a positive factor $-V_M$ is the scalar curvature of a left-invariant metric.)
+\par\emph{$M$ is not solvable.} Then $M=\s\oplus\R z$ with $\s$ simple of dimension three. The derivation $\ad_{e_5}$ of $M$ maps $\s=[M,M]$ and the centre $\R z$ to themselves. On $\s$ it is $\ad_x$ with $x\in\s$, and on $z$ it is a number, which is $\tr A=0$. So $L=\s\oplus\R^2$, where $\R^2$ is spanned by $z$ and $e_5-x$. Let $g=g_\s+g_0$ with $g_0\in\R^2$. Take $X=0$ on $\s$ and on $g_0$, and $X=2$ on a second vector of $\R^2$. Then $\sigma=2$, and $f$ and $g$ have the weights $0+1$ and $0+1$. So $V=0$ by Lemma~\ref{key}, which contradicts \eqref{neg}.
+
+This proves Theorem~\ref{main} for $D=6$, and the proof is complete.\qed
+
+\section{Remarks}
+\paragraph{Critical points with $V=0$ exist.} For example, in $D=6$ let $Z=0$ and let $m$ be antisymmetric. These are Scherk--Schwarz reductions of the seven-dimensional theory.
+
+\paragraph{All field equations are needed.} The statement is about critical points in all scalar directions. If one imposes only some of the field equations, for instance only those of $\sm{gl}(5)$ in $D=6$, the proof does not apply, because it uses the directions $\La^2U$ as well.
+
+\paragraph{Why five dimensions are different.} For $Z=0$ in $D=7$ the condition $(p-2)a=(2-q)b$ can be solved with $a$ and $b$ of opposite sign only if $p-2$ and $q-2$ have the same sign. For the gauge groups $SO(p,q)$ with $p+q=5$ this is impossible. In $D=5$ the corresponding groups have $p+q=6$, and $SO(3,3)$ is the first example. The present proof does not extend to $D=5$, because there the theories with gauge groups $SO(6)$, $SO(3,3)$ and $SO^*(6)$ have critical points with $V\ne0$, so by Lemma~\ref{key} their embedding tensors are not in $\g.\T$. Lemma~\ref{key} reduces the search for critical points with $V\ne0$ in $D=5$ and $D=4$ to embedding tensors with $\T\notin\g.\T$. We do not know a list of these.
+
+\section*{Programs}
+The proof is by hand. The programs in the folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-maximal-supergravity-no-de-sitter}\end{center}
+check it with exact integers. For examples of every normal form in $D=8$, $7$ and $6$ they test the quadratic constraint as printed in the sources, before and after a random duality transformation, for $D=7$ and $6$ also the invariance of $\T$ under its own gauge generators, and $X.\T=\T$ for the generators given above. For $D=6$ they also compare \eqref{ce}, \eqref{c1} and \eqref{c2} with \eqref{q6}, by ranks modulo a prime of spaces of polynomials, and they check \eqref{pot}, \eqref{gl1} and \eqref{split} at random integer points. Each program contains controls, that is, wrong statements that it has to reject. The programs test examples. That the list of cases is complete is proved in the text only.
+
+\section*{Statement on the use of artificial intelligence, and status}
+Artificial intelligence was used for assistance. The author takes responsibility for the content. The paper has not been peer reviewed. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{AH} D.~Andriot, L.~Horer, (Quasi-) de Sitter solutions across dimensions and the TCC bound, arXiv:2208.14462, doi:10.1007/JHEP01(2023)020.
+\bibitem{BDHS} K.~Bautier, S.~Deser, M.~Henneaux, D.~Seminara, No cosmological $D=11$ supergravity, arXiv:hep-th/9704131, doi:10.1016/S0370-2693(97)00639-4.
+\bibitem{BSS} E.~Bergshoeff, H.~Samtleben, E.~Sezgin, The gaugings of maximal $D=6$ supergravity, JHEP 0803 (2008) 068, arXiv:0712.4277.
+\bibitem{CDIZ} F.~Catino, G.~Dall'Agata, G.~Inverso, F.~Zwirner, On the moduli space of spontaneously broken $N=8$ supergravity, arXiv:1307.4389, doi:10.1007/JHEP09(2013)040.
+\bibitem{CL} A.~Chamblin, N.~D.~Lambert, de Sitter space from M-theory?, arXiv:hep-th/0102159, doi:10.1016/S0370-2693(01)00536-6.
+\bibitem{DI} G.~Dall'Agata, G.~Inverso, On the vacua of $N=8$ gauged supergravity in 4 dimensions, arXiv:1112.3345, doi:10.1016/j.nuclphysb.2012.01.023.
+\bibitem{DIP} G.~Dall'Agata, G.~Inverso, D.~Partipilo, Old and new vacua of 5D maximal supergravity, arXiv:2101.04149, doi:10.1007/JHEP04(2021)039.
+\bibitem{Dib} G.~Dibitetto, Gauged supergravities and the physics of extra dimensions, thesis, arXiv:1210.2301.
+\bibitem{DFM} G.~Dibitetto, J.~J.~Fern\'andez-Melgarejo, D.~Marqu\'es, All gaugings and stable de Sitter in $D=7$ half-maximal supergravity, arXiv:1506.01294.
+\bibitem{DFMR} G.~Dibitetto, J.~J.~Fern\'andez-Melgarejo, D.~Marqu\'es, D.~Roest, Duality orbits of non-geometric fluxes, Fortschr.\ Phys.\ 60 (2012) 1123, arXiv:1203.6562.
+\bibitem{FOT} J.~J.~Fern\'andez-Melgarejo, T.~Ort\'in, E.~Torrente-Lujan, The general gaugings of maximal $d=9$ supergravity, arXiv:1106.1760, doi:10.1007/JHEP10(2011)068.
+\bibitem{FNS} T.~Fischbacher, H.~Nicolai, H.~Samtleben, Vacua of maximal gauged $D=3$ supergravities, arXiv:hep-th/0207206.
+\bibitem{GH} G.~W.~Gibbons, C.~M.~Hull, De Sitter space from warped supergravity solutions, arXiv:hep-th/0111072.
+\bibitem{HLW} P.~S.~Howe, N.~D.~Lambert, P.~C.~West, A new massive type IIA supergravity from compactification, arXiv:hep-th/9707139, doi:10.1016/S0370-2693(97)01199-4.
+\bibitem{LDS} A.~Le~Diffon, H.~Samtleben, Supergravities without an action: gauging the trombone, arXiv:0809.5180, doi:10.1016/j.nuclphysb.2008.11.010.
+\bibitem{Par} D.~Partipilo, New methods for old problems: vacua of maximal $D=7$ supergravities, JHEP 09 (2022) 096, arXiv:2205.06245.
+\bibitem{dRDY} M.~de~Roo, G.~Dibitetto, Y.~Yin, Critical points of maximal $D=8$ gauged supergravities, JHEP 1201 (2012) 029, arXiv:1110.2886.
+\bibitem{SW} H.~Samtleben, M.~Weidner, The maximal $D=7$ supergravities, arXiv:hep-th/0506237, doi:10.1016/j.nuclphysb.2005.07.028.
+\bibitem{Tri} M.~Trigiante, Gauged supergravities, arXiv:1609.09745, doi:10.1016/j.physrep.2017.03.001.
+\bibitem{dWST} B.~de~Wit, H.~Samtleben, M.~Trigiante, On Lagrangians and gaugings of maximal supergravities, arXiv:hep-th/0212239, doi:10.1016/S0550-3213(03)00059-2.
+\end{thebibliography}
+\end{document}
